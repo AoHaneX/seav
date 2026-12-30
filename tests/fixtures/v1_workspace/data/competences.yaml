@@ -1,0 +1,55 @@
+'#1':
+  titre: Python et programmation
+  elements:
+  - Python
+  - programmation orientée objet
+  - scripts et automatisation
+  - lecture de documentation
+'#2':
+  titre: Web et API
+  elements:
+  - HTML
+  - CSS
+  - JavaScript
+  - Django
+  - API REST
+'#3':
+  titre: Bases de données
+  elements:
+  - SQL
+  - SQLite
+  - PostgreSQL
+'#4':
+  titre: Outils et déploiement
+  elements:
+  - Git
+  - GitHub
+  - ligne de commande
+  - Docker (découverte)
+'#5':
+  titre: Tests et qualité
+  elements:
+  - pytest
+  - tests unitaires
+  - débogage
+  - relecture de code
+'#6':
+  titre: Applications de bureau
+  elements:
+  - PySide6
+  - Tkinter
+  - interfaces simples et accessibles
+'#7':
+  titre: Documentation et organisation
+  elements:
+  - Markdown
+  - README clairs
+  - méthode agile
+  - suivi de tâches
+'#8':
+  titre: Savoir-être
+  elements:
+  - curiosité
+  - esprit d’équipe
+  - persévérance
+  - sens de l’organisation

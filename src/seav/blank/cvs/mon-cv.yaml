@@ -1,0 +1,31 @@
+format_version: 3
+id: mon-cv
+nom: Mon CV
+langue: fr
+ordre: 1
+titre: ''
+accroche: ''
+template: visuel.html
+max_pages: 1
+experiences: []
+competences: []
+projets: []
+formations: []
+langues: []
+formats:
+  graphique:
+    rubriques:
+    - profil
+    - experiences
+    - projets
+    - competences
+    - formation
+    - langues
+  ats:
+    rubriques:
+    - profil
+    - competences
+    - experiences
+    - projets
+    - formation
+    - langues

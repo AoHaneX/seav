@@ -1,0 +1,40 @@
+nom: Prénom NOM
+localisation: Votre ville
+email: prenom.nom@example.com
+telephone: +33 6 00 00 00 00
+disponibilite: Disponible à partir de septembre 2027
+liens:
+- label: Portfolio
+  url: https://example.com/mon-portfolio
+  masquer_ats: true
+- label: LinkedIn
+  url: https://www.linkedin.com/in/votre-profil
+github: ''
+langues:
+- nom: Français
+  niveau: langue maternelle
+- nom: Anglais
+  niveau: B2
+- nom: Espagnol
+  niveau: A2
+formations:
+- titre: BUT Informatique
+  organisme: IUT de Votre ville
+  periode: Septembre 2025 – juin 2028 · en cours
+  detail: Programmation, bases de données, réseaux et gestion de projet en équipe
+- titre: Initiation à la programmation Python
+  organisme: Formation en ligne
+  periode: Été 2024
+  detail: Premiers scripts, petits jeux et exercices corrigés
+- titre: Baccalauréat général
+  organisme: Lycée Exemple, Votre ville
+  periode: Septembre 2022 – juin 2025 · mention bien
+  detail: Numérique et sciences informatiques, mathématiques
+recommandations:
+- citation: Prénom a fait preuve de sérieux et de curiosité tout au long de son stage.
+  auteur: Prénom NOM · Entreprise Exemple
+- citation: Prénom s’est vite senti à l’aise dans l’équipe et n’hésitait pas à poser les bonnes questions.
+  auteur: Prénom NOM · Agence Exemple
+methode: Je documente mes projets et je fais relire mon code par un camarade ou un enseignant avant de le rendre.
+a_confirmer:
+- Remplacer les informations d’exemple (nom, contacts, parcours) par les vôtres

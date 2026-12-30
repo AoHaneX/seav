@@ -1,0 +1,18 @@
+/* Modèles Sobre et Professionnel du CV graphique, et page à une colonne : joint à visuel.css seulement quand ils sont choisis (Moderne, deux colonnes = visuel.css seul). */
+.tpl-sobre h2 { border-bottom: .25mm solid var(--border); color: var(--ink); letter-spacing: .3pt; }
+.tpl-sobre aside { background: transparent; }
+.tpl-sobre li::marker { color: var(--muted); }
+.tpl-sobre .skill h3, .tpl-sobre .certifications li strong { color: var(--ink); }
+.tpl-sobre .project h3 a, .tpl-sobre .certifications li a { border-bottom-color: var(--border); }
+.tpl-sobre .tags li { background: transparent; }
+.tpl-pro h2 { border-bottom: 0; border-left: 1.2mm solid var(--copper); background: var(--ice); padding: .6mm 2mm; }
+.tpl-pro aside { background: var(--paper); border-left: .5mm solid var(--navy); }
+.tpl-pro .entry h3 { color: var(--navy); }
+.tpl-pro .meta { font-style: italic; }
+.tpl-pro .tags li { background: var(--ice); border-color: transparent; }
+.single { display: block; }
+.single main { padding: 4mm 12mm 3mm; }
+.single section[data-section="competences"], .single section[data-section="formation"], .single section[data-section="complements"] { display: grid; grid-template-columns: 1fr 1fr; column-gap: 8mm; }
+.single section[data-section="competences"] > h2, .single section[data-section="formation"] > h2, .single section[data-section="complements"] > h2 { grid-column: 1 / -1; }
+.single .languages, .single .certifications .plain { display: flex; flex-wrap: wrap; gap: .8mm 6mm; }
+.single .certifications .plain li { margin-bottom: 0; }

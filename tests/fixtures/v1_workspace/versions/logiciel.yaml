@@ -1,0 +1,34 @@
+nom: logiciel
+titre: Développeur logiciel Python junior
+template: ats.html
+accroche: Étudiant en informatique à Votre ville, je cherche une alternance de développeur logiciel à partir de septembre 2027. En parallèle de mes cours, je crée mes propres applications de bureau pour transformer des idées en outils simples et utiles. Curieux et persévérant, j’apprécie le travail collectif et les revues de code.
+missions:
+- scripts
+- correction
+- tests
+- documentation
+competences:
+- '#1'
+- '#6'
+- '#5'
+- '#3'
+- '#4'
+- '#7'
+projets:
+- budget
+- quiz
+- bibliotheque
+rubriques_visuel:
+- profil
+- experiences
+- projets
+- competences
+- formation
+- langues
+rubriques_ats:
+- profil
+- competences
+- experiences
+- projets
+- formation
+- langues

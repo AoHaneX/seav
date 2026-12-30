@@ -1,0 +1,89 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seav"
+dynamic = ["version"]
+description = "Atelier pour fabriquer son CV en quelques minutes, sur Windows (suite ReefKit)"
+readme = "README.md"
+authors = [{ name = "AoHane" }]
+# Code under MIT; artwork reserved (see LICENSE); bundled Chakra Petch font under OFL.
+license = "MIT AND LicenseRef-SeaV-Assets AND OFL-1.1"
+license-files = ["LICENSE", "src/seav/assets/licenses/*.txt"]
+requires-python = ">=3.11"
+# Essentials: QtWidgets, QtGui and QtCore for the window. WebEngine (Chromium inside Qt) prints the PDFs and will draw
+# the preview; its wheel pulls PySide6-Addons, which it needs. No browser to install (see docs/decisions/0003).
+dependencies = [
+    "PySide6-Essentials>=6.8,<7",
+    "PySide6-WebEngine>=6.8,<7",
+    "Jinja2>=3.1,<4",
+    "PyYAML>=6,<7",
+    "pypdf>=7.2,<8",
+]
+classifiers = [
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "Natural Language :: French",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "ruff>=0.14,<1", "mypy>=1.13"]
+audit = ["bandit>=1.9,<2", "pip-audit>=2.10,<3"]
+# Pillow builds the .ico from the PNG icons during the PyInstaller build only.
+build = ["pyinstaller>=6.11,<7", "Pillow>=11,<14"]
+
+[project.gui-scripts]
+seav = "seav.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "seav.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+# Templates, print stylesheets and the blank and demo starter files are read from the installed package (see docs/decisions/0002).
+[tool.setuptools.package-data]
+seav = [
+    "assets/**/*.png",
+    "assets/**/*.webp",
+    "assets/**/*.ttf",
+    "assets/**/*.txt",
+    "assets/*.md",
+    "assets/agent.json",
+    "templates/*.html",
+    "styles/*.css",
+    "blank/**/*.yaml",
+    "blank/**/*.css",
+    "demo/**/*.yaml",
+    "demo/**/*.css",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["slow: prints real PDFs with Qt WebEngine (a few seconds); skip with -m 'not slow'"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
+extend-exclude = ["build", "dist", "release"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*.py" = ["E402"]
+# `located(where, lambda: ...)` runs the lambda at once, inside the loop: the loop variables cannot change under it.
+"src/seav/api/*.py" = ["B023"]
+
+# Lenient on purpose: the engine ported from the original script is mostly untyped; annotate when touching code.
+[tool.mypy]
+python_version = "3.11"
+files = ["src/seav"]
+warn_unused_ignores = true
+check_untyped_defs = false
+disallow_untyped_defs = false
+ignore_missing_imports = true

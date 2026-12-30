@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="{{ langue }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ nom }} — {{ titre }}</title>
+  <style>{{ font_face | safe }}
+  {{ theme | safe }}
+  {{ css | safe }}</style>
+</head>
+<body class="{{ layout }}{{ body_extra | default("") }}">
+  {% macro identity() -%}
+  <header>{% if photo | default(none) %}<img class="photo" src="{{ photo.src }}" alt="{{ photo.alt }}">{% endif %}
+    <div class="bubble bubble-one"></div><div class="bubble bubble-two"></div><div class="bubble bubble-three"></div>{% if surtitre and layout != 'ats' %}
+    <p class="kicker">{{ surtitre }}</p>{% endif %}
+    <h1>{{ nom }}</h1>
+    <p class="job">{{ titre }}</p>
+    <p class="contacts">{{ localisation }} · {{ disponibilite }}</p>
+    <p class="contacts">{{ email }} · {{ telephone }}</p>
+    <nav aria-label="Liens professionnels">
+      {% for lien in liens %}<a href="{{ lien.url }}">{% if layout == 'ats' %}{{ lien.url | replace('https://', '') | trim('/') }}{% else %}{{ lien.label }}{% endif %}</a>{% endfor %}
+      {% if github %}<a href="{{ github }}">{{ github | replace('https://', '') | replace('http://', '') | trim('/') }}</a>{% endif %}
+    </nav>
+  </header>
+  {%- endmacro %}
+
+  {% macro bullets(item, names) -%}{%- for name in names -%}{%- if item[name] -%}<ul class="sublist {{ name }}">{% for text in item[name] %}<li>{{ text }}</li>{% endfor %}</ul>{%- endif -%}{%- endfor -%}{%- endmacro -%}{%- macro tech(item) -%}{%- if item.technologies -%}<p class="stack">{{ item.technologies | join(' · ') }}</p>{%- endif -%}{%- endmacro -%}{%- macro project_links(item) -%}{%- if item.liens -%}<p class="links">{% for lien in item.liens %}{% if not loop.first %} · {% endif %}{% if lien.url %}<a href="{{ lien.url }}">{% if layout == 'ats' %}{{ lien.url | replace('https://', '') | replace('http://', '') | trim('/') }}{% else %}{{ lien.label or lien.url }}{% endif %}</a>{% else %}{{ lien.label }}{% endif %}{% endfor %}</p>{%- endif -%}{%- endmacro -%}
+  {% macro profile_section() -%}
+  <section class="profile" data-section="profil"><h2>{{ titres.get('profil') or 'Profil' }}</h2><p>{{ accroche }}</p></section>
+  {%- endmacro %}
+
+  {% macro skills_section(mode) -%}
+  <section data-section="competences"><h2>{{ titres.get('competences') or ('Compétences techniques' if mode == 'visuel' else 'Compétences') }}</h2>
+    {% for competence in competences %}
+    <div class="skill">
+      {% if competence.titre %}<h3>{{ competence.titre }}</h3>{% endif %}
+      {% if mode == 'visuel' and skills_style | default('texte') == 'pastilles' %}<ul class="chips">{% for element in competence.elements %}<li>{{ element }}</li>{% endfor %}</ul>{% elif mode == 'visuel' and skills_style | default('texte') == 'liste' %}<ul>{% for element in competence.elements %}<li>{{ element }}</li>{% endfor %}</ul>{% else %}<p>{{ competence.elements | join(', ') }}</p>{% endif %}
+    </div>
+    {% endfor %}
+  </section>
+  {%- endmacro %}
+
+  {% macro experience_section() -%}
+  <section data-section="experiences">
+    <h2>{{ titres.get('experiences') or 'Expériences professionnelles' }}</h2>{% for experience in experiences %}
+    {% if experience.affichage == 'missions' %}<div class="entry main-role{{ ' split' if (experience.missions | length) + (experience.realisations | default([]) | length) + (experience.resultats | default([]) | length) > 5 }}">
+      <h3>{{ experience.poste }} <span>· {{ experience.entreprise }}</span></h3>
+      <p class="meta">{{ experience.contrat }} · {{ experience.periode }}</p>
+      <ul>{% for mission in experience.missions %}<li>{{ mission }}</li>{% endfor %}</ul>{{ bullets(experience, ['realisations', 'resultats']) }}{{ tech(experience) }}
+    </div>{% else %}<div class="entry stage">
+      <h3>{{ experience.poste }} <span>· {{ experience.entreprise }}</span></h3>
+      <p class="meta">{{ experience.contrat }} · {{ experience.periode }}</p><p>{{ experience.description }}</p>{{ bullets(experience, ['realisations', 'resultats']) }}{{ tech(experience) }}
+    </div>{% endif %}
+    {% endfor %}
+  </section>
+  {%- endmacro %}
+
+  {% macro projects_section(mode) -%}
+  <section class="projects" data-section="projets"><h2>{{ titres.get('projets') or 'Projets' }}</h2>
+    {% for projet in projets %}
+    {% if projet.visible %}
+    <div class="entry project{{ ' split' if (projet.realisations | length) + (projet.responsabilites | length) + (projet.resultats | length) > 4 }}">
+      <h3>{% if projet.url %}<a href="{{ projet.url }}">{{ projet.nom }}</a>{% else %}{{ projet.nom }}{% endif %} <span>· {{ projet.type }}</span></h3>
+      <p>{{ projet.description }}</p>{{ bullets(projet, ['realisations', 'responsabilites', 'resultats']) }}
+      <p class="stack">{{ projet.stack }}</p>{{ project_links(projet) }}
+    </div>
+    {% endif %}
+    {% endfor %}
+  </section>
+  {%- endmacro %}
+
+  {% macro formation_section() -%}
+  <section data-section="formation"><h2>{{ titres.get('formation') or 'Formation' }}</h2>
+    {% for formation in formations %}
+    {% if formation.visible %}
+    <div class="formation entry"><h3>{{ formation.titre }}</h3><p class="organisation">{{ formation.organisme }}</p><p class="meta">{{ formation.periode }}</p><p class="detail">{{ formation.detail }}</p>{{ bullets(formation, ['acquis', 'competences', 'travaux']) }}{{ tech(formation) }}</div>
+    {% endif %}
+    {% endfor %}
+  </section>
+  {%- endmacro %}
+
+  {% macro languages_section() -%}
+  <section class="language-section" data-section="langues"><h2>{{ titres.get('langues') or 'Langues' }}</h2>
+    <ul class="languages">{% for language in langues %}<li><strong>{{ language.nom }}</strong><span> — {{ language.niveau }}</span></li>{% endfor %}</ul>
+  </section>
+  {%- endmacro %}
+
+  {%- macro certifications_section() -%}
+  <section class="certifications" data-section="certifications"><h2>{{ titres.get('certifications') or 'Certifications' }}</h2>
+    <ul class="plain">{% for certification in certifications %}<li><strong>{% if certification.url %}<a href="{{ certification.url }}">{{ certification.titre }}</a>{% else %}{{ certification.titre }}{% endif %}</strong>{% if certification.organisme %}<span> — {{ certification.organisme }}</span>{% endif %}{% if certification.date %}<span class="meta"> · {{ certification.date }}</span>{% endif %}{% if certification.competences %}<span class="meta"> · {{ certification.competences | join(', ') }}</span>{% endif %}</li>{% endfor %}</ul>
+  </section>
+  {%- endmacro %}
+
+  {%- macro interests_section() -%}
+  <section class="interests" data-section="centres_interet"><h2>{{ titres.get('centres_interet') or 'Centres d’intérêt' }}</h2>
+    <ul class="tags">{% for interest in centres_interet %}<li>{{ interest }}</li>{% endfor %}</ul>
+  </section>
+  {%- endmacro %}
+
+  {%- macro transversal_section() -%}
+  <section class="transversal" data-section="competences_transversales"><h2>{{ titres.get('competences_transversales') or 'Compétences transversales' }}</h2>
+    <ul class="tags">{% for skill in competences_transversales %}<li>{{ skill }}</li>{% endfor %}</ul>
+  </section>
+  {%- endmacro %}
+
+  {%- macro complements_section() -%}
+  <section class="complements" data-section="complements"><h2>{{ titres.get('complements') or 'Informations complémentaires' }}</h2>
+    {% for complement in complements %}<div class="entry complement">{% if complement.titre %}<h3>{{ complement.titre }}</h3>{% endif %}<p>{{ complement.texte }}</p></div>
+    {% endfor %}
+  </section>
+  {%- endmacro %}
+
+  {% macro render_section(section_id, mode) -%}
+    {% if section_id in vides %}{# nothing to print: no lone title #}
+    {% elif section_id == 'profil' %}{{ profile_section() }}
+    {% elif section_id == 'competences' %}{{ skills_section(mode) }}
+    {% elif section_id == 'experiences' %}{{ experience_section() }}
+    {% elif section_id == 'projets' %}{{ projects_section(mode) }}
+    {% elif section_id == 'formation' %}{{ formation_section() }}
+    {% elif section_id == 'langues' %}{{ languages_section() }}
+    {% elif section_id == 'certifications' %}{{ certifications_section() }}
+    {% elif section_id == 'centres_interet' %}{{ interests_section() }}
+    {% elif section_id == 'competences_transversales' %}{{ transversal_section() }}
+    {% elif section_id == 'complements' %}{{ complements_section() }}
+    {% endif %}
+  {%- endmacro %}
+
+  {% if layout == 'visuel' %}{% set aside_ids = aside_sections | default(['competences', 'formation', 'langues', 'certifications', 'centres_interet', 'competences_transversales', 'complements']) %}
+  <article class="page">
+    {{ identity() }}
+    {% if single_column | default(false) %}<div class="columns single">
+      <main>
+        {% for section_id in sections %}{{ render_section(section_id, 'visuel') }}{% endfor %}
+      </main>
+    </div>{% else %}<div class="columns">
+      <main>
+        {% for section_id in sections %}
+          {% if section_id not in aside_ids %}{{ render_section(section_id, 'visuel') }}{% endif %}
+        {% endfor %}
+      </main>
+      <aside>
+        {% for section_id in sections %}
+          {% if section_id in aside_ids %}{{ render_section(section_id, 'visuel') }}{% endif %}
+        {% endfor %}
+      </aside>
+    </div>{% endif %}
+    <footer><span>CV · {{ nom }}</span><span>{{ email }} · {{ telephone }}</span></footer>
+  </article>
+  {% else %}
+  <article class="page">
+    {{ identity() }}
+    <main>
+      {% for section_id in sections %}{{ render_section(section_id, 'ats') }}{% endfor %}
+    </main>
+  </article>
+  {% endif %}
+</body>
+</html>
+

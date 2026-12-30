@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+.env
+
+# Windows / outils
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
+# Espace de travail de développement (jamais versionné : données personnelles de CV)
+output/
+backups/
+*.pending.pdf
+
+# Builds
+build/
+dist/
+release/
+*.invalid.json
+/AGENTS.md
+
+# Termes personnels du garde-fou de tests/test_starter.py : jamais publiés
+tests/private-terms.txt
+
+# Raccourci de lancement personnel, jamais publié (l'installeur le remplace)
+Lancer-SeaV.bat

@@ -1,0 +1,12 @@
+/* Rubriques ajoutées en V2 (colonne de droite) : jointes à visuel.css seulement quand le CV en montre une. */
+.tags { display: flex; flex-wrap: wrap; gap: .9mm 1.2mm; list-style: none; padding: 0; margin: 0; }
+.tags li { margin: 0; padding: .35mm 1.8mm; border: .25mm solid var(--border); border-radius: 2mm; background: white; font-size: 6.8pt; line-height: 1.2; }
+.tags li::marker { content: ''; }
+.certifications .plain { list-style: none; padding: 0; margin: 0; }
+.certifications .plain li { padding: 0; margin-bottom: 1.3mm; font-size: 7pt; break-inside: avoid; }
+.certifications .plain li::marker { content: ''; }
+.certifications li strong { color: var(--navy); }
+.certifications li a { border-bottom: .2mm solid var(--turquoise); }
+.certifications .meta { font-size: 6.5pt; }
+.complement { margin-bottom: 1.5mm; }
+.complement p { font-size: 7pt; }

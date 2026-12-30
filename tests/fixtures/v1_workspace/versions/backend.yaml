@@ -1,0 +1,34 @@
+nom: backend
+titre: Développeur Backend Python junior
+template: ats.html
+accroche: Étudiant en informatique à Votre ville, je cherche une alternance de développeur backend Python à partir de septembre 2027. Curieux et persévérant, j’aime comprendre comment fonctionne un service de bout en bout, repérer l’origine d’un bug et écrire des tests qui rassurent. J’apprécie les équipes où l’on partage ses connaissances.
+missions:
+- scripts
+- correction
+- tests
+- outils
+competences:
+- '#1'
+- '#2'
+- '#3'
+- '#5'
+- '#4'
+- '#7'
+projets:
+- bibliotheque
+- meteo
+- quiz
+rubriques_visuel:
+- profil
+- experiences
+- projets
+- competences
+- formation
+- langues
+rubriques_ats:
+- profil
+- competences
+- experiences
+- projets
+- formation
+- langues

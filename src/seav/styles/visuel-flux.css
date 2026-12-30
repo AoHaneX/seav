@@ -1,0 +1,12 @@
+/* The graphic page of a CV that may use several sheets (max_pages > 1): the page grows by whole sheets and the two columns
+   continue on the next one (pdf_engine.FLOW_SCRIPT sets the last sheet to its full height just before printing). */
+body.visuel.flux .page { height: auto; min-height: 297mm; display: flex; flex-direction: column; overflow: visible; }
+body.visuel.flux header { flex: none; }
+body.visuel.flux .columns { flex: 1 1 auto; height: auto; }
+body.visuel.flux main, body.visuel.flux aside { box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+body.visuel.flux section { break-inside: auto; }
+body.visuel.flux h2, body.visuel.flux h3 { break-after: avoid; }
+body.visuel.flux li { break-inside: avoid; }
+body.visuel.flux p { orphans: 2; widows: 2; }
+body.visuel.flux .entry.split { break-inside: auto; }
+body.visuel.flux footer { position: static; flex: none; margin: 0 12mm; }

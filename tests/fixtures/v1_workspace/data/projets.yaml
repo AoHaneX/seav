@@ -1,0 +1,39 @@
+budget:
+  nom: Suivi de budget
+  type: Projet personnel · v1.0
+  description: Application de bureau pour noter ses dépenses, les classer par catégorie et consulter un
+    bilan mensuel.
+  stack: Python · PySide6 · SQLite · pytest
+  url: https://github.com/votre-pseudo/suivi-budget
+  masquer_ats: false
+portfolio:
+  nom: Mon portfolio
+  type: Projet personnel · en cours
+  description: Site web statique qui présente mes projets, mon parcours et mes coordonnées.
+  stack: HTML · CSS · JavaScript
+  url: https://example.com/mon-portfolio
+  masquer_ats: true
+bibliotheque:
+  nom: Bibliothèque de quartier
+  type: Projet de formation
+  description: Application web pour gérer les livres, les adhérents et les emprunts, avec comptes
+    utilisateurs et droits d’accès.
+  stack: Python · Django · SQLite
+  url: https://github.com/votre-pseudo/bibliotheque
+  masquer_ats: false
+meteo:
+  nom: Station météo
+  type: Projet de formation
+  description: Script qui récupère les prévisions d’une API publique, les enregistre et trace un graphique
+    de la semaine.
+  stack: Python · API REST · matplotlib
+  url: https://github.com/votre-pseudo/station-meteo
+  masquer_ats: false
+quiz:
+  nom: Quiz de culture générale
+  type: Projet de classe
+  description: Jeu en ligne de commande avec niveaux de difficulté, scores sauvegardés et tests
+    automatisés.
+  stack: Python · pytest
+  url: https://github.com/votre-pseudo/quiz
+  masquer_ats: false

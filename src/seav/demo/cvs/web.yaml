@@ -1,0 +1,59 @@
+format_version: 3
+id: web
+nom: Web
+langue: fr
+ordre: 4
+titre: Développeur Web Python / Django junior
+accroche: Étudiant en informatique à Votre ville, je cherche une alternance de développeur web à partir
+  de septembre 2027. J’aime concevoir des pages claires, relier un site à une base de données et vérifier
+  que tout fonctionne avant de le présenter. Curieux et persévérant, j’apprécie les équipes où l’on échange
+  et où l’on avance ensemble.
+template: ats.html
+max_pages: 1
+experiences:
+- id: exp-1
+  missions:
+  - scripts
+  - correction
+  - tests
+  - equipe
+- id: exp-2
+  missions: []
+- id: exp-3
+  missions: []
+competences:
+- '#1'
+- '#2'
+- '#3'
+- '#5'
+- '#4'
+- '#8'
+projets:
+- bibliotheque
+- portfolio
+- meteo
+formations:
+- for-1
+- for-2
+- for-3
+langues:
+- lan-1
+- lan-2
+- lan-3
+formats:
+  graphique:
+    rubriques:
+    - profil
+    - experiences
+    - projets
+    - competences
+    - formation
+    - langues
+  ats:
+    rubriques:
+    - profil
+    - competences
+    - experiences
+    - projets
+    - formation
+    - langues

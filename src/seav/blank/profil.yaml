@@ -1,0 +1,16 @@
+format_version: 3
+nom: ''
+email: ''
+telephone: ''
+github: ''
+liens: []
+bibliotheques:
+- code: fr
+  libelle: Français
+  defaut: true
+  archivee: false
+- code: en
+  libelle: English
+  defaut: false
+  archivee: false
+interface_langue: fr

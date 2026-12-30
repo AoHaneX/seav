@@ -1,0 +1,219 @@
+format_version: 3
+code: fr
+localisation: Votre ville
+disponibilite: Disponible à partir de septembre 2027
+langues:
+- id: lan-1
+  nom: Français
+  niveau: langue maternelle
+- id: lan-2
+  nom: Anglais
+  niveau: B2
+- id: lan-3
+  nom: Espagnol
+  niveau: A2
+formations:
+- id: for-1
+  titre: BUT Informatique
+  organisme: IUT de Votre ville
+  periode: Septembre 2025 – juin 2028 · en cours
+  detail: Programmation, bases de données, réseaux et gestion de projet en équipe
+- id: for-2
+  titre: Initiation à la programmation Python
+  organisme: Formation en ligne
+  periode: Été 2024
+  detail: Premiers scripts, petits jeux et exercices corrigés
+- id: for-3
+  titre: Baccalauréat général
+  organisme: Lycée Exemple, Votre ville
+  periode: Septembre 2022 – juin 2025 · mention bien
+  detail: Numérique et sciences informatiques, mathématiques
+experiences:
+- id: exp-1
+  poste: Assistant développeur Python
+  entreprise: Entreprise Exemple · Votre ville
+  contrat: Stage
+  periode: Avril – juin 2026
+  affichage: missions
+  description: ''
+  missions:
+    scripts: Écriture de petits scripts Python pour automatiser des tâches répétitives de l’équipe et
+      gagner du temps au quotidien.
+    correction: Correction d’anomalies simples dans une application interne, de la reproduction du problème
+      jusqu’à la proposition de correctif relue par un collègue.
+    tests: Ajout de tests pytest sur des fonctions existantes, y compris les cas limites, pour éviter
+      que les erreurs ne reviennent.
+    documentation: Rédaction d’un guide de démarrage clair pour aider les prochains stagiaires à installer
+      le projet en quelques minutes.
+    equipe: Participation aux réunions d’équipe et aux revues de code avec des développeurs expérimentés,
+      en posant des questions et en appliquant leurs conseils.
+    outils: Utilisation quotidienne de Git, de branches et de demandes de fusion pour proposer des changements
+      en toute sécurité.
+    veille: Découverte d’une nouvelle bibliothèque puis présentation de ses avantages à l’équipe lors
+      d’un point de fin de stage.
+    presentation: Présentation de mon travail devant l’équipe en fin de stage, avec une démonstration
+      et un bilan de ce que j’ai appris.
+- id: exp-2
+  poste: Stagiaire développeur web
+  entreprise: Agence Exemple · Votre ville
+  contrat: Stage
+  periode: Janvier – février 2025
+  affichage: description
+  description: Intégration de pages HTML et CSS, petits modules JavaScript, documentation technique et
+    présentation du travail au client.
+  missions: {}
+- id: exp-3
+  poste: Stage d’observation
+  entreprise: Mairie de Votre ville
+  contrat: Stage
+  periode: Février 2022
+  affichage: description
+  description: Découverte du service informatique, aide à la préparation de postes de travail et rédaction
+    d’un compte rendu de stage.
+  missions: {}
+competences:
+  '#1':
+    titre: Python et programmation
+    elements:
+    - id: ele-1
+      texte: Python
+    - id: ele-2
+      texte: programmation orientée objet
+    - id: ele-3
+      texte: scripts et automatisation
+    - id: ele-4
+      texte: lecture de documentation
+  '#2':
+    titre: Web et API
+    elements:
+    - id: ele-5
+      texte: HTML
+    - id: ele-6
+      texte: CSS
+    - id: ele-7
+      texte: JavaScript
+    - id: ele-8
+      texte: Django
+    - id: ele-9
+      texte: API REST
+  '#3':
+    titre: Bases de données
+    elements:
+    - id: ele-10
+      texte: SQL
+    - id: ele-11
+      texte: SQLite
+    - id: ele-12
+      texte: PostgreSQL
+  '#4':
+    titre: Outils et déploiement
+    elements:
+    - id: ele-13
+      texte: Git
+    - id: ele-14
+      texte: GitHub
+    - id: ele-15
+      texte: ligne de commande
+    - id: ele-16
+      texte: Docker (découverte)
+  '#5':
+    titre: Tests et qualité
+    elements:
+    - id: ele-17
+      texte: pytest
+    - id: ele-18
+      texte: tests unitaires
+    - id: ele-19
+      texte: débogage
+    - id: ele-20
+      texte: relecture de code
+  '#6':
+    titre: Applications de bureau
+    elements:
+    - id: ele-21
+      texte: PySide6
+    - id: ele-22
+      texte: Tkinter
+    - id: ele-23
+      texte: interfaces simples et accessibles
+  '#7':
+    titre: Documentation et organisation
+    elements:
+    - id: ele-24
+      texte: Markdown
+    - id: ele-25
+      texte: README clairs
+    - id: ele-26
+      texte: méthode agile
+    - id: ele-27
+      texte: suivi de tâches
+  '#8':
+    titre: Savoir-être
+    elements:
+    - id: ele-28
+      texte: curiosité
+    - id: ele-29
+      texte: esprit d’équipe
+    - id: ele-30
+      texte: persévérance
+    - id: ele-31
+      texte: sens de l’organisation
+projets:
+  budget:
+    nom: Suivi de budget
+    type: Projet personnel · v1.0
+    description: Application de bureau pour noter ses dépenses, les classer par catégorie et consulter
+      un bilan mensuel.
+    stack: Python · PySide6 · SQLite · pytest
+    url: https://github.com/votre-pseudo/suivi-budget
+    masquer_ats: false
+    masquer_graphique: false
+  portfolio:
+    nom: Mon portfolio
+    type: Projet personnel · en cours
+    description: Site web statique qui présente mes projets, mon parcours et mes coordonnées.
+    stack: HTML · CSS · JavaScript
+    url: https://example.com/mon-portfolio
+    masquer_ats: true
+    masquer_graphique: false
+  bibliotheque:
+    nom: Bibliothèque de quartier
+    type: Projet de formation
+    description: Application web pour gérer les livres, les adhérents et les emprunts, avec comptes utilisateurs
+      et droits d’accès.
+    stack: Python · Django · SQLite
+    url: https://github.com/votre-pseudo/bibliotheque
+    masquer_ats: false
+    masquer_graphique: false
+  meteo:
+    nom: Station météo
+    type: Projet de formation
+    description: Script qui récupère les prévisions d’une API publique, les enregistre et trace un graphique
+      de la semaine.
+    stack: Python · API REST · matplotlib
+    url: https://github.com/votre-pseudo/station-meteo
+    masquer_ats: false
+    masquer_graphique: false
+  quiz:
+    nom: Quiz de culture générale
+    type: Projet de classe
+    description: Jeu en ligne de commande avec niveaux de difficulté, scores sauvegardés et tests automatisés.
+    stack: Python · pytest
+    url: https://github.com/votre-pseudo/quiz
+    masquer_ats: false
+    masquer_graphique: false
+certifications: []
+centres_interet: []
+competences_transversales: []
+complements: []
+recommandations:
+- id: rec-1
+  citation: Prénom a fait preuve de sérieux et de curiosité tout au long de son stage.
+  auteur: Prénom NOM · Entreprise Exemple
+- id: rec-2
+  citation: Prénom s’est vite senti à l’aise dans l’équipe et n’hésitait pas à poser les bonnes questions.
+  auteur: Prénom NOM · Agence Exemple
+methode: Je documente mes projets et je fais relire mon code par un camarade ou un enseignant avant de
+  le rendre.
+a_confirmer:
+- Remplacer les informations d’exemple (nom, contacts, parcours) par les vôtres

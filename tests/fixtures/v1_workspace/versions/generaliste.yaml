@@ -1,0 +1,42 @@
+nom: generaliste
+titre: Développeur Python · Web et applications
+template: visuel.html
+accroche: Étudiant en informatique à Votre ville, je cherche une alternance de développeur Python à partir de septembre 2027. Curieux et persévérant, j’aime comprendre comment les choses fonctionnent, tester mes idées et finir ce que je commence. J’apprécie les équipes où l’on s’entraide et où l’on apprend ensemble.
+missions:
+- scripts
+- correction
+- tests
+- documentation
+- equipe
+- outils
+- presentation
+competences:
+- '#1'
+- '#2'
+- '#3'
+- '#6'
+- '#5'
+- '#4'
+- '#7'
+- '#8'
+projets:
+- budget
+- bibliotheque
+- meteo
+- portfolio
+- quiz
+max_pages: 1
+rubriques_visuel:
+- profil
+- experiences
+- projets
+- competences
+- formation
+- langues
+rubriques_ats:
+- profil
+- competences
+- experiences
+- projets
+- formation
+- langues

@@ -1,0 +1,33 @@
+principale:
+  entreprise: Entreprise Exemple · Votre ville
+  poste: Assistant développeur Python
+  contrat: Stage
+  periode: Avril – juin 2026
+  missions:
+    scripts: Écriture de petits scripts Python pour automatiser des tâches répétitives de l’équipe et gagner
+      du temps au quotidien.
+    correction: Correction d’anomalies simples dans une application interne, de la reproduction du problème
+      jusqu’à la proposition de correctif relue par un collègue.
+    tests: Ajout de tests pytest sur des fonctions existantes, y compris les cas limites, pour éviter que
+      les erreurs ne reviennent.
+    documentation: Rédaction d’un guide de démarrage clair pour aider les prochains stagiaires à installer
+      le projet en quelques minutes.
+    equipe: Participation aux réunions d’équipe et aux revues de code avec des développeurs expérimentés,
+      en posant des questions et en appliquant leurs conseils.
+    outils: Utilisation quotidienne de Git, de branches et de demandes de fusion pour proposer des
+      changements en toute sécurité.
+    veille: Découverte d’une nouvelle bibliothèque puis présentation de ses avantages à l’équipe lors d’un
+      point de fin de stage.
+    presentation: Présentation de mon travail devant l’équipe en fin de stage, avec une démonstration et
+      un bilan de ce que j’ai appris.
+stages:
+- poste: Stagiaire développeur web
+  entreprise: Agence Exemple · Votre ville
+  periode: Janvier – février 2025
+  description: Intégration de pages HTML et CSS, petits modules JavaScript, documentation technique et
+    présentation du travail au client.
+- poste: Stage d’observation
+  entreprise: Mairie de Votre ville
+  periode: Février 2022
+  description: Découverte du service informatique, aide à la préparation de postes de travail et rédaction
+    d’un compte rendu de stage.

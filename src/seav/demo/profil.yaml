@@ -1,0 +1,22 @@
+format_version: 3
+nom: Prénom NOM
+email: prenom.nom@example.com
+telephone: +33 6 00 00 00 00
+github: ''
+liens:
+- id: lie-1
+  label: Portfolio
+  url: https://example.com/mon-portfolio
+  masquer_ats: true
+  masquer_graphique: false
+- id: lie-2
+  label: LinkedIn
+  url: https://www.linkedin.com/in/votre-profil
+  masquer_ats: false
+  masquer_graphique: false
+bibliotheques:
+- code: fr
+  libelle: Français
+  defaut: true
+  archivee: false
+interface_langue: fr

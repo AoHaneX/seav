@@ -1,0 +1,50 @@
+@page { size: A4; margin: 0; }
+* { box-sizing: border-box; font-variant-ligatures: none; }
+html, body { margin: 0; padding: 0; }
+body { background: #d9e7ed; color: var(--ink); font: 7.35pt/1.25 "Segoe UI", Arial, sans-serif; }
+.page { width: 210mm; height: 297mm; margin: 14px auto; background: var(--paper); position: relative; overflow: hidden; }
+header { height: 50mm; background: linear-gradient(135deg, var(--navy), var(--navy-deep)); color: white; padding: 6mm 13mm 5mm; border-top: 2.5mm solid var(--turquoise); position: relative; overflow: hidden; }
+header::after { content: ''; position: absolute; right: -23mm; bottom: -37mm; width: 75mm; height: 75mm; border: .7mm solid rgba(39,224,255,.26); border-radius: 50%; box-shadow: 0 0 0 8mm rgba(27,197,235,.05), 0 0 0 20mm rgba(27,197,235,.035); }
+.bubble { position: absolute; border: .6mm solid var(--focus); border-radius: 50%; opacity: .78; }
+.bubble-one { width: 7mm; height: 7mm; right: 27mm; top: 9mm; }
+.bubble-two { width: 3.5mm; height: 3.5mm; right: 20mm; top: 6mm; }
+.bubble-three { width: 2mm; height: 2mm; right: 18mm; top: 15mm; }
+h1 { font-family: "Chakra Petch", Consolas, sans-serif; font-size: 21.5pt; line-height: 1.02; letter-spacing: -.35pt; margin: 0; }
+.job { font-family: "Chakra Petch", Consolas, sans-serif; font-size: 13pt; color: var(--turquoise); margin: 1.2mm 0 1.8mm; }
+.contacts { margin: .55mm 0; color: #e8edff; font-size: 7.4pt; }
+nav { display: flex; gap: 4mm; margin-top: 1.5mm; font-size: 7.2pt; }
+a { color: inherit; text-decoration: none; }
+nav a { color: white; border-bottom: .3mm solid var(--turquoise); }
+.columns { display: grid; grid-template-columns: 126mm 84mm; height: 238mm; }
+main { padding: 4mm 6mm 3mm 12mm; }
+aside { background: var(--ice); padding: 4mm 7mm 3mm 6mm; border-left: .3mm solid var(--border); }
+section { margin-bottom: 2.4mm; break-inside: avoid; }
+h2 { margin: 0 0 1.35mm; padding-bottom: .8mm; border-bottom: .45mm solid var(--copper); font-family: "Chakra Petch", "Segoe UI", sans-serif; font-size: 9.4pt; line-height: 1.15; text-transform: uppercase; letter-spacing: .4pt; color: var(--navy); }
+h3 { font-size: 8.2pt; line-height: 1.18; margin: 0 0 .4mm; }
+h3 span { font-weight: 400; }
+p { margin: 0 0 .7mm; }
+.meta { color: var(--muted); font-size: 6.9pt; }
+ul { padding-left: 3.7mm; margin: 1mm 0 0; }
+li { padding-left: .3mm; margin-bottom: .65mm; }
+li::marker { color: var(--copper); }
+.entry { margin-bottom: 1.6mm; break-inside: avoid; }
+.main-role { margin-bottom: 2mm; }
+.stage { font-size: 7pt; }
+.stage h3 { font-size: 7.8pt; }
+.skill { margin-bottom: 1.65mm; break-inside: avoid; }
+.skill h3 { color: var(--navy); }
+.skill p, .formation p { font-size: 7pt; }
+.projects { margin-bottom: 0; }
+.project { margin-bottom: 1.45mm; }
+.project h3 a { border-bottom: .2mm solid var(--turquoise); }
+.project p { font-size: 7pt; }
+.project .stack { display: block; margin: .3mm 0 0; color: var(--muted); font-size: 6.9pt; }
+.formation { margin-bottom: 1.7mm; break-inside: avoid; }
+.formation .detail { font-size: 6.9pt; color: var(--muted); }
+.languages { list-style: none; padding: 0; margin: 0; }
+.languages li { padding: 0; margin-bottom: .8mm; }
+.languages li::marker { content: ''; }
+footer { position: absolute; left: 12mm; right: 12mm; bottom: 0; height: 9mm; display: flex; justify-content: space-between; align-items: center; border-top: .3mm solid var(--border); font-size: 6.3pt; color: var(--muted); letter-spacing: .2pt; }
+@media print { body { background: white; } .page { margin: 0; } * { -webkit-print-color-adjust: exact; print-color-adjust: exact; } }
+@media screen and (max-width: 800px) { .page { margin: 0; } }
+

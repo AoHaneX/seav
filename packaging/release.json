@@ -1,0 +1,28 @@
+{
+  "convention": 1,
+  "id": "seav",
+  "appName": "SeaV",
+  "displayName": "SeaV",
+  "repository": "AoHaneX/seav",
+  "executable": "SeaV.exe",
+  "installer": true,
+  "versionSources": [
+    {
+      "file": "src/seav/__init__.py",
+      "pattern": "^__version__ = \"([^\"]+)\""
+    }
+  ],
+  "changelog": "CHANGELOG.md",
+  "userData": [
+    {
+      "path": "%USERPROFILE%\\Documents\\SeaV (ou le dossier Documents redirigé, ou SEAV_HOME)",
+      "content": "Votre profil, vos CV, votre apparence, les sauvegardes et les PDF produits ; jamais supprimé par la désinstallation"
+    }
+  ],
+  "notes": [
+    "Première release : le nom (SeaV, ex-Atelier CV) et la licence (MIT, illustrations réservées) ne sont pas encore définitifs.",
+    "Interface assistant locale : SeaV.exe --api (marqueur _internal\\seav\\assets\\agent.json), pilotée par le connecteur seav de ReefKit Tools (publié dans la même série).",
+    "L'application ne fait aucun appel réseau : le moteur PDF refuse toute requête qui n'est pas locale.",
+    "Le paquet embarque Chromium (Qt WebEngine) pour fabriquer les PDF : il est volumineux, et la taille est normale."
+  ]
+}

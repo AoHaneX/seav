@@ -1,0 +1,38 @@
+@page { size: A4; margin: 7mm 13mm; }
+* { box-sizing: border-box; font-variant-ligatures: none; }
+body { margin: 0; background: white; color: #111; font: 8.8pt/1.22 Arial, sans-serif; }
+.page { max-width: 184mm; margin: 0 auto; }
+.bubble { display: none; }
+header { margin-bottom: 1.8mm; }
+h1 { font-size: 20.5pt; line-height: 1.1; margin: 0 0 .6mm; }
+.job { font-size: 13pt; font-weight: bold; margin: 0 0 1.2mm; }
+p { margin: 0 0 .4mm; }
+.contacts { display: inline; font-size: 8.4pt; margin-right: 2mm; }
+nav { display: flex; gap: 4mm; font-size: 8pt; margin-top: 1mm; }
+a { color: #111; text-decoration: none; }
+section { margin-bottom: 1.15mm; }
+h2 { font-size: 10.8pt; margin: 0 0 .8mm; border-bottom: .7px solid #555; padding-bottom: .55mm; }
+h3 { font-size: 9.4pt; line-height: 1.17; margin: 0; }
+h3 span { font-weight: normal; }
+.meta, .stack { font-size: 8pt; }
+.project .stack { display: block; margin-top: .35mm; color: #444; }
+.entry { margin-bottom: 1mm; break-inside: avoid; }
+ul { padding-left: 4.2mm; margin: .65mm 0 1mm; }
+li { margin-bottom: .5mm; }
+.skill { margin-bottom: .55mm; }
+.skill h3, .skill p { display: inline; }
+.skill h3::after { content: ' : '; }
+.formation { margin-bottom: .8mm; }
+.formation h3 { display: inline; }
+.formation > p { display: inline; }
+.formation > p::before { content: ' · '; }
+.formation .detail { display: block; font-size: 8pt; margin-top: .3mm; }
+.formation > p.detail::before { content: none; }
+.languages { display: flex; flex-wrap: wrap; gap: .8mm 5mm; list-style: none; padding: 0; margin: 0; }
+.languages li { margin: 0; }
+footer { padding-top: .8mm; border-top: .7px solid #aaa; font-size: 7.2pt; }
+/* pagination: a title never ends a page alone, a bullet is not cut, a long entry may continue on the next page */
+h2, h3 { break-after: avoid; }
+li { break-inside: avoid; }
+p { orphans: 2; widows: 2; }
+.entry.split { break-inside: auto; }

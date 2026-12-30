@@ -1,0 +1,7 @@
+/* Rubriques ajoutées en V2 : jointes à ats.css seulement quand le CV en montre une (le rendu des autres CV ne change pas). */
+.tags { display: flex; flex-wrap: wrap; gap: .4mm 1.6mm; list-style: none; padding: 0; margin: 0; }
+.tags li { margin: 0; }
+.tags li:not(:last-child)::after { content: ','; }
+.certifications .plain { list-style: none; padding: 0; margin: 0; }
+.certifications .plain li { margin-bottom: .5mm; break-inside: avoid; }
+.complement { margin-bottom: .8mm; }
