@@ -1,6 +1,6 @@
 # Journal des modifications
 
-## 0.2.0
+## 1.0.0
 
 Première version publiée. SeaV s'appelait
 Atelier CV ; son espace de travail est repris au premier lancement, sans rien perdre.

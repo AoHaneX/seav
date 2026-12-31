@@ -21,7 +21,7 @@
   ],
   "notes": [
     "Première release : le nom (SeaV, ex-Atelier CV) et la licence (MIT, illustrations réservées) ne sont pas encore définitifs.",
-    "Interface assistant locale : SeaV.exe --api (marqueur _internal\\seav\\assets\\agent.json), pilotée par le connecteur seav de ReefKit Tools (publié dans la même série).",
+    "Interface assistant locale : SeaV.exe --api (marqueur _internal\\seav\\assets\\agent.json), pilotée par le connecteur seav de ReefKit Tools (livré avec une prochaine version de ReefKit Tools).",
     "L'application ne fait aucun appel réseau : le moteur PDF refuse toute requête qui n'est pas locale.",
     "Le paquet embarque Chromium (Qt WebEngine) pour fabriquer les PDF : il est volumineux, et la taille est normale."
   ]
